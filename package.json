@@ -1,0 +1,24 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "Created a basic Restaurant Page.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gitlukazaridze-arch/Restaurant-Page.git"
+  },
+  "keywords": [],
+  "author": "luka_zaridze <gitlukazaridze@gmail.com>",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/gitlukazaridze-arch/Restaurant-Page/issues"
+  },
+  "homepage": "https://github.com/gitlukazaridze-arch/Restaurant-Page#readme",
+  "devDependencies": {
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
+  }
+}

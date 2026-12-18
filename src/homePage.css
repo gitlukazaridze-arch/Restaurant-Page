@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Roboto';font-size: 22px;
+}
+
+body{
+    margin: 0;
+    background-color: darkgrey;
+}
+
+nav{
+    margin: 0;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 10vh;
+    background-color: cadetblue;
+    gap: 3vw;
+}
+
+nav > button{
+    width: 10vw;
+    height: 5vh;
+    background-color:darkslategrey;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.homePage{
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    align-items: center;
+    line-height: 1.5rem;
+    background-image: url("./restaurant-interior.jpg");
+    background-size: 100% 100%;
+} */
+
+.homePage > p{
+    margin-left: 3vw;
+    margin-right: 3vw; 
+}
+
+.homePage > h1{
+    font-size: 1.5rem;
+}
+
+.homePage .Images{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 3vh;
+}
+
+.homePage .Images > div{
+    width: 25vw;
+    height: 30vh;
+    border: 1px solid black;
+}
+
+.homePage div > img{
+    height: 100%;
+    width: 100%;
+}
